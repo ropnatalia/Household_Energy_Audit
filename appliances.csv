@@ -1,0 +1,6 @@
+Appliance,Power_W,Hours_per_day,Quantity
+Television,100,5,1
+Refrigerator,150,24,1
+Iron,1200,1,1
+Laptop,60,6,1
+Bulb,10,8,5
