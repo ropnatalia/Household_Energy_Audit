@@ -236,6 +236,20 @@ fig2.text(
 )
 fig2.subplots_adjust(bottom=0.18)
 
+charts_dir = Path(__file__).resolve().parent / "output" / "graphs"
+charts_dir.mkdir(parents=True, exist_ok=True)
+fig1.savefig(
+    charts_dir / "figure_1_monthly_energy_by_appliance.png",
+    dpi=300,
+    bbox_inches="tight",
+)
+fig2.savefig(
+    charts_dir / "figure_2_energy_distribution.png",
+    dpi=300,
+    bbox_inches="tight",
+)
+print(f"\nSaved chart images to: {charts_dir}")
+
 plt.show()
 
 
